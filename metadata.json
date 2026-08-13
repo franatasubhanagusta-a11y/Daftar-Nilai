@@ -1,0 +1,6 @@
+{
+  "name": "SiNilai SD - Daftar Nilai Sekolah Dasar",
+  "description": "Aplikasi manajemen daftar nilai siswa Sekolah Dasar (SD) berbasis React & Express API, mendukung Kurikulum Merdeka & K13, cetak rapor, serta CRUD data siswa, guru, dan nilai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
